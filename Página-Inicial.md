@@ -1,1 +1,0 @@
-Projeto desenvolvido em 2018/2 para matéria de Estruturas de Dados utilizando uma fila de prioridades de impressão, com foco nas necessidades da Escola Adiron Gonçalves Boaventura. 
